@@ -41,14 +41,13 @@ def correcto():
 
 def incorrecto():
     mensaje.setText('incorrecto')
-    mensaje.show()
+    mensaje.show() 
 
 
 rb3.clicked.connect(correcto)
 rb1.clicked.connect(incorrecto)
 rb2.clicked.connect(incorrecto)
 rb4.clicked.connect(incorrecto)
-
 
 
 window.show()
