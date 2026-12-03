@@ -1,12 +1,13 @@
 from PyQt5.QtWidgets import QWidget, QApplication, QLabel , QPushButton , QVBoxLayout
 from PyQt5.QtCore import Qt
 from inst import txt_title, win_width, win_height, win_x , win_y , txt_hello , txt_next, txt_instruction
+from secon_win import TestWin
 
 
 class MainWin(QWidget):
     def __init__(self) :
         super().__init__()
-        self.set_appear
+        self.set_appear()
         self.initUI()
         self.connection()
         self.show()
@@ -16,7 +17,7 @@ class MainWin(QWidget):
         self.setWindowTitle(txt_title)
         self.resize(win_width,win_height)
         self.move(win_x,win_y)
-        1
+        
 
     def initUI(self) :
         self.hello_txt = QLabel('¡Bienvenido al Programa de detección de estado de salud!')
@@ -36,7 +37,13 @@ class MainWin(QWidget):
         self.setLayout(self.layout)
 
     def connection(self) :
-        1
+        self.button.clicked.connect(self.next_click)
+
+
+
+    def next_click(self) :
+        self.hide()
+        self.tw = TestWin()
 
 app = QApplication([])
 win = MainWin()
