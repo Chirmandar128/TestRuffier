@@ -1,6 +1,6 @@
 from PyQt5.QtWidgets import QWidget, QApplication, QLabel , QPushButton , QVBoxLayout
 from PyQt5.QtCore import Qt
-from inst import txt_title, win_width, win_height, win_x , win_y , txt_hello , txt_next, txt_instruction
+from inst import *
 from secon_win import TestWin
 
 
